@@ -426,7 +426,7 @@ export function ArenaPage() {
               <div className="mt-12 text-center border-t border-theme-border/60 pt-10 pb-6">
                 <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-pearl/10 border border-pearl/20 text-2xl mb-4">✦</div>
                 <p className="text-theme-muted/70 text-sm mb-2 max-w-sm mx-auto">
-                  Pearl AI is grounded in millions of real expert Q&As — RAG-powered answers with higher accuracy, judged by 12,000+ licensed experts
+                  Pearl AI is grounded in millions of real expert Q&As — RAG-powered answers with higher accuracy, judged by 20,000+ licensed experts
                 </p>
                 <div className="flex items-center justify-center gap-5 mt-4">
                   <a href="https://www.pearl.com/enterprise" target="_blank" rel="noopener noreferrer"
