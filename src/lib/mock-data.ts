@@ -306,7 +306,7 @@ export const MOCK_BENCHMARKS: BenchmarkSuite[] = DOMAIN_IDS.map((domain, i) => {
 export const PLATFORM_STATS = {
   // Core counters
   totalSessions: 12847,
-  totalExperts: 12000,
+  totalExperts: 20000,
   modelsTracked: ALL_MODELS.length,
   domainsActive: 6,
   avgJudgmentTime: '< 3 min',

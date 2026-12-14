@@ -30,7 +30,7 @@ export function ExpertJudgePanel({
         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-theme-overlay/[0.04] border border-theme-border text-xs mb-2">
           <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
           {usesRealExpert ? (
-            <span className="text-green-400/80">Licensed {domainInfo?.expertShort ?? domainInfo?.expert} available via Pearl API</span>
+            <span className="text-green-400/80">Licensed {domainInfo?.expertShort ?? 'Expert'} available via Pearl API</span>
           ) : (
             <span className="text-theme-muted">{domainInfo?.expert} · AI simulation</span>
           )}

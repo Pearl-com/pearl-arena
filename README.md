@@ -60,7 +60,7 @@ See [`src/lib/pearl-api.ts`](src/lib/pearl-api.ts) for the full implementation.
 | **Pearl AI Completions** | `pearl-ai` | RAG-powered AI responses grounded in millions of real expert Q&As | Arena — Pearl AI's response card |
 | **AI + Expert Verified** | `pearl-ai-verified` | AI answers first, then a human expert verifies the response | Expert judgment panel (verified badge) |
 | **AI + Expert Transition** | `pearl-ai-expert` | AI responds immediately, then seamlessly hands off to a live expert | Expert judgment flow with retry polling |
-| **Direct Expert** | `expert` | Routes directly to a licensed professional from Pearl's 12,000+ expert network | "Ask Licensed Expert to Judge" button |
+| **Direct Expert** | `expert` | Routes directly to a licensed professional from Pearl's 20,000+ expert network | "Ask Licensed Expert to Judge" button |
 
 ### Key integration patterns demonstrated
 
